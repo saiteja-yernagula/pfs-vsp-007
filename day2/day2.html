@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- 
+    ctrl /---creates a comment
+
+  
+
+    types of tags
+    1) container tags or pair tags-which contains both open and closing tag
+    <h1></h1>
+
+    2) void tags or self closing tag
+    which contains only open tag
+    <br>
+    img, br,hr
+
+
+      anchor tags
+    it is used for internal and external routing
+
+    external routing
+    1) absolute external routing
+ <a href="https://en.wikipedia.org/wiki/HTML" target="_blank">html</a> <br>
+    <hr>
+    <a href="https://en.wikipedia.org/wiki/css" target="_self">css</a> <br> <hr>
+    <a href="https://en.wikipedia.org/wiki/js">js</a> <hr>
+
+    <a href="tel:893743874">call us</a> <br>
+    <a href="mailto:saiteja@codegnan.com">mail us</a> <br>
+    <a href="https://wa.me/789348438">whatsap us</a>
+
+    2) relative external routing
+
+
+    attribute
+    it provides the extra information about an element
+
+    href--it will provide the resource to the anchor tag
+    target--it will define where resource should be opened
+
+    br
+    it will add the line break
+
+    hr
+    it will add the horizontal ruler
+
+    <img src="" alt="">
+
+    src- it will define the resourcce link or path
+    alt- it will provide alternate text when the image is broken
+    width
+    height
+    -->
+
+    <a href="#tbl">tables</a>
+    <a href="#lst">list tags</a>
+    <a href="about.html">about</a><br>
+    <a href="contact.html">contact</a><br>
+
+    <!-- absolute image -->
+    <img alt="html image" height="300px" width="50%" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQLibN7BUyYuXv-HSHayvd9h9U7NNd4_IUs-UkSYZYalfgnwqNIvgDHk5Aa&s=10">
+   <!-- relatie image -->
+    <img src="images.jpeg" width="300px" height="300px" alt="">
+  
+
+    <!-- list tags
+     ordered 
+
+     type='a'
+     type='A'
+     type='i'
+     type='I'
+
+     unordered list
+     type='disc'
+     type='circle'
+     type='square'
+
+    -->
+     <ol id="lst" type="I">
+        <li>html</li>
+        <li>css</li>
+        <li>js</li>
+     </ol>
+
+     <ul type="square">
+        <li>python</li>
+        <li>sql</li>
+     </ul>
+
+     <!-- tables
+      
+     rows
+     cols
+     -->
+     <table id="tbl" border="2" cellpadding="10" cellspacing="5" width="50%">
+        <tr>
+            <th>id</th>
+            <th>name</th>
+            <th>city</th>
+        </tr>
+        <tr>
+            <td>1</td>
+            <td>john</td>
+            <td>vizag</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td>jessy</td>
+            <td>hyd</td>
+        </tr>
+     </table>
+
+</body>
+</html>

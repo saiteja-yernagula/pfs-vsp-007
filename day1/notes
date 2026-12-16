@@ -1,0 +1,41 @@
+
+Live server
+Live preview
+es lint
+es7+ react
+
+
+Html- hypertext markup language
+
+hypertext- a text referred to another text 
+markup- a set of rules that defines how content should be displayed on the browser
+
+it is a standard markup language that is used to create the structure for the 
+web pages
+it contains series of elements that are represented by tags
+
+tag--open tag         closing tag
+<reserverword>content</reserverword>     element
+<reserverword>content</reserverword>     element
+<reserverword>content</reserverword>     element
+<reserverword>content</reserverword>     element
+<reserverword>content</reserverword>     element
+
+heading tags
+h1- h6
+<h1>heading</h1>
+
+
+basic structure of html
+declcartion- it tells the type and version of the document
+html- it acts as a root element
+head- it is used to define the title,metadata and thirdy party links
+<!DOCTYPE html>
+<html>
+ <head>
+  <title>day1 page</title>
+ </head>
+ <body>
+   content
+ </body>
+</html>
