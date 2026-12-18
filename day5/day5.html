@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<!-- 
+css - cascading style sheet
+
+cascading- flowing
+stylesheet- a docc which contains styles
+
+it is a style sheet language that describes the presentaionn of a web page
+it deals with colors, fonts, layouts, tranisiontion ,animations and responsiveness
+
+how to insert css
+1) inline css- styles are embebed within the html tag using style attribute
+    <h1 style="color:red;">heading 1</h1>
+
+2) internal css
+styles are embeded to the the document in head section using style tag
+
+<style>
+    
+
+     selector{
+     property:value;
+     }
+
+     h2{
+     color:blue;
+     }
+    </style>
+    
+    3) external css
+    styles are defined in demo.css file
+in demo.css
+h3{
+    color:orange;
+}
+
+external file can be linked using link tag
+
+
+inline having high priority
+internal and external it depepends on how we define
+
+-->
+
+<link rel="stylesheet" href="demo.css">
+<style>
+   /* h2{
+     color:blue;
+     }
+    div{
+        color:green;
+    } */
+
+    
+
+     /* 
+     
+     
+
+selector
+it is used to target the html elements for applyin styles
+
+1) simple selectors
+
+   a) tagname or element selector
+      h2{
+     color:blue;
+     }
+
+   b) class selector
+   it is denoted by .classname
+   it is used to style multiple element at once
+   we can define multipoe class name with in the tag
+
+   c) id selector
+   it is used to style element uniquely
+   same id cannot be used for the multiple element
+   it is having a high priority
+
+
+   d) universal selector
+   it is defined with *
+
+   *{
+   border :2px solid red;
+   }
+
+2) combinators
+3) pseudu class
+4) pseudo element
+5) attibute
+
+id having high priority
+class having high prioity than tagname
+
+
+
+box model
+it defined presentation of a element
+it contains four components
+
+1) content
+   width: 500px 300px or 40% or 50%
+   height: 400px
+2) padding
+it is the space inside of an element
+
+       padding:20px;
+        padding:10px 20px 30px 40px;
+        padding:10px  30px 40px;
+        padding:10px   40px;
+     
+3) border
+border: 2px solid black;
+
+solid
+double
+dotted
+dashed
+ridge
+groove
+ none
+
+4) margin
+it is spacce outside of the content
+margin:20px;
+margin:10px 20px 30px 40px;
+margin:10px 20px  40px;
+margin:10px   40px;
+
+     */
+
+      .fe{
+        background:lightcoral;
+        color:white;
+     }
+     .be{
+        background:lightseagreen;
+     }
+     .skill{
+        color:black;
+     }
+
+     #demo{
+        background:red;
+     }
+
+     span{
+        background:violet;
+     }
+
+     #container{
+        background:lightseagreen;
+        width:25%;
+        height:300px;
+        padding:20px;
+        padding:10px 20px 30px 40px;
+        padding:10px  30px 40px;
+        padding:10px   40px;
+border: 5px solid black;
+border: 5px double black;
+border: 5px dotted black;
+border: 5px dashed black;
+border: 5px ridge black;
+border: 5px groove black;
+border-radius:50%;
+border-radius:10px;
+margin:20px;
+margin:10px 20px 30px 40px;
+margin:10px 20px  40px;
+margin:10px   40px;
+     }
+
+ *{
+ margin:0;
+ padding:0;
+ box-sizing: border-box;
+   }
+   
+</style>
+</head>
+<body>
+
+
+    <div id="container">container</div>
+    <div id="container">container</div>
+
+    <span class="sp" id="el">inline content</span>
+
+    <h1 class="fe">Frontend technologies</h1>
+    <p class="fe">it deals with the ui</p>
+    <div class="fe skill">html</div>
+    <div class="fe skill " id="demo">css</div>
+    <div class="fe skill">js</div>
+
+    <h1 class="be">Backend technologies</h1>
+    <p>it deals with the logic part</p>
+    <div>python</div>
+    <div>fastapi</div>
+    <div>sql</div>
+    
+    <!-- <h1 style="color:red;background:green;">heading 1</h1>
+    <h2>heading 2</h2>
+    <h2>heading 2</h2>
+    <h3>heading 3</h3>
+
+    <div>content</div> -->
+</body>
+</html>
