@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+      <!-- 
+    combinators
+    it is used to target the html element based on the relation 
+    1) descendent selector
+    it is denoted space 
+    it will select all the childs
+
+    2) child selector
+    it is denoted by > symbol
+    it will selecct only direcct child
+
+
+
+
+    inline block inline-block
+
+    block
+    complete space
+    it will take all the properties
+    display:block;
+
+    inline
+    necessary space
+    we cannot apply width,height and margin top & bottom
+
+    inline-block
+    it will behave like a innlline but takes properties like block level 
+    display:inline-block;
+    
+
+    text properties
+
+    text-align: center
+    text-align: right
+    text-align: left
+
+    spacing
+    letter-spacing:10px;
+    word-spacing:10px;
+    line-height:2;
+
+    text-shadow:horizontaloffset verticaloffset blurradiud color;
+
+    text-shadow:10px 5px 10px red;
+
+
+    box-shadow:horizontaloffset verticaloffset blurradiud blurstrenth color;
+    box-shadow:10px 5px 10px 10px red;
+
+
+
+
+    font properties
+    font-size:1.3rem;
+    font-family:cursive;
+    font-weight: 300 -900;
+
+
+    background properties
+    hover
+    transitions
+
+    -->
+
+    <style>
+        /* div p{
+         border:1px solid red;
+        }
+
+        div>p{
+            background:yellow;
+        }
+
+        p{
+            background:blue;
+            width:50%;
+            height:300px;
+            margin:40px;
+            padding:40px;
+        }
+        span{
+            background: red;
+            width:100px;
+            height:100px;
+            margin:10px;
+            padding:20px;
+           display:inline-block;
+        }
+        p{
+            color:white;
+            text-align:center;
+            text-align:right;
+            text-align:left;
+            letter-spacing:10px;
+            word-spacing:10px;
+            line-height:1.5;
+
+    box-shadow:0px 0px 10px 2px black;
+font-size:1.3rem;
+    font-family:cursive;
+    font-weight:900;
+
+        }
+
+        h3{
+    text-shadow: 0px 0px 4px red;
+
+        }
+        h4{
+            text-shadow: 1px 1px 1px green;
+        } */
+
+
+        .card img{
+            width:300px;
+            height:300px;
+        }
+        .parent{
+            text-align: center;
+        }
+        .card{
+            background:lightsalmon;
+            width:25%;
+            display:inline-block;
+            padding:10px;
+            margin:10px;
+            box-shadow:0px 0px 8px 1px black;
+
+            transition: all 0.5s;
+        }
+
+        .card:hover{
+            background:seagreen;
+            color:white;
+            transform: translate(-20px ,-20px);
+            transform: rotate(10deg);
+            transform: scale(1.1);
+        }
+
+
+    </style>
+</head>
+<body>
+  
+    <!-- <div>
+        <p>paragraph1-child </p>
+        <h1>
+            <p>paragraph 2 - sub child</p>
+        </h1>
+    </div>
+
+    <p>
+        Lorem ipsum <span>dolor</span> sit amet consectetur adipisicing elit. Voluptate consectetur eos at consequuntur corrupti veritatis, molestiae quo, dolor odit atque molestias tempora cupiditate animi ad illo officia, eveniet pariatur nisi!
+    </p>
+
+
+    <p>
+        content
+    </p>
+
+    <h3>heading 3</h3>
+    <h4>heading 4</h4> -->
+
+
+    <div class="parent">
+        <div class="card">
+            <div><img src="https://i.ytimg.com/vi/00bLHDtU7U4/sddefault.jpg" alt=""></div>
+            <h1>Python fullstack</h1>
+            <p>explore python and react</p>
+            <button>view details</button>
+        </div>
+         <div class="card">
+            <div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ3Aa-mFbulTXRh61hBaWtc0InEl9b-DrgtBG7QBK1uP657Y-cUbZQgAk0b&s=10" alt=""></div>
+            <h1>Java Fullstack</h1>
+            <p>explore java and react</p>
+            <button>view details</button>
+        </div>
+         <div class="card">
+            <div><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5r8ygIHpStW6h5-cbZ_DyEwS9TtxObmOZNOKeMi3_Hg&s=10" alt=""></div>
+            <h1>Mern stack</h1>
+            <p>explore node js and react</p>
+            <button>view details</button>
+        </div>
+    </div>
+
+
+
+</body>
+</html>
