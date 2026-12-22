@@ -10,7 +10,7 @@
     it is used to target the html element based on the relation 
     1) descendent selector
     it is denoted space 
-    it will select all the childs
+    it will select all the childs and grand child
 
     2) child selector
     it is denoted by > symbol
@@ -66,6 +66,7 @@
     background properties
     hover
     transitions
+    transform- rotate, translate, scale
 
     -->
 
@@ -144,6 +145,15 @@ font-size:1.3rem;
             transform: scale(1.1);
         }
 
+      .container{
+        background:lightsalmon;
+        height:500px;
+        background-image:url('https://static.vecteezy.com/system/resources/thumbnails/082/450/839/small/cairn-stone-balance-with-sunset-mountains-background-photo.jpg');
+        background-repeat:no-repeat;
+        /* background-size:cover;  
+        background-size:contain;   */
+        background-size:100% 100%;  
+        }
 
     </style>
 </head>
@@ -191,6 +201,7 @@ font-size:1.3rem;
     </div>
 
 
+    <div class="container">content</div>
 
 </body>
 </html>

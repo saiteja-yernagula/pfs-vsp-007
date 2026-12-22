@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+        }
+        header,footer{
+            background:navy;
+            padding:30px;
+            text-align:center;
+        }
+        header button{
+          background:rgb(89, 89, 255);
+          padding:20px;
+          color:white;
+          border:none;
+          border-radius:20px;
+          margin:10px;
+          transition: all 0.3s;
+        }
+
+        header button:hover{
+            background:rgb(62, 62, 205);
+            transform: translate(0,-5px);
+        }
+
+        .s1{
+            height:500px;
+            background:linear-gradient(rgba(0,0,0,0.4),rgba(0,0,0,0.5)),url('https://png.pngtree.com/thumb_back/fh260/background/20240610/pngtree-computer-of-a-programmer-with-lines-code-of-software-image_15746003.jpg');
+            color:white;
+            background-size:100% 100%;
+            padding:200px 150px;
+            text-align: center;
+            font-size:1.3rem;
+        }
+
+        .s2{
+            padding:70px;
+            text-align: center;
+        }
+        .box{
+            color:white;
+            font-weight:900;
+            width:20%;
+            padding:50px;
+            display:inline-block;
+            border-radius:10px;
+            margin:10px;
+            box-shadow: 0px 0px 5px 1px black;
+        }
+
+        .s3{
+            padding:40px;
+            text-align: center;
+            background:whitesmoke;
+        }
+        .card{
+            width:30%;
+            border:2px solid blue;
+            padding:30px;
+            display:inline-block;
+            font-size: 1.2rem;
+            line-height: 1.4;
+            margin:10px;
+            border-radius:8px;
+            background:white;
+            transition: all 0.5s;
+        }
+        .card:hover{
+            transform: translate(0,-12px);
+        }
+
+
+        .s4{
+            padding:20px 180px;
+            text-align: center;
+        }
+        .s4box{
+            background:lightslategray;
+            padding:10px;
+            margin:10px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <button>Home</button>
+        <button>About</button>
+        <button>Services</button>
+        <button>Contact</button>
+    </header>
+
+    <section class="s1">
+        <h1>Learn CSS Through Projects</h1>
+        <p>This project demonstrates CSS Colors, Backgrounds,
+             Flexbox, Box Model, Typography, Shadows, and Responsive Design in one modern webpage.</p>
+
+    </section>
+
+    <section class="s2">
+        <h1>🎨 CSS Colors</h1>
+        <div class="container">
+            <div class="box" style="background:red">Red</div>
+            <div class="box" style="background:blue">Blue</div>
+            <div class="box" style="background:green">Green</div>
+            <div class="box" style="background:violet">Violet</div>
+        </div>
+    </section>
+
+    <section class="s3">
+        <h1>📦 CSS Box Model</h1>
+        <div class="parent">
+            <div class="card">
+                <h3>Card One</h3>
+                <p>Padding creates space inside the element. Border surrounds the content. Margin creates space outside the element.</p>
+            </div>
+
+            <div class="card">
+                <h3>Card One</h3>
+                <p>Padding creates space inside the element. Border surrounds the content. Margin creates space outside the element.</p>
+            </div>
+
+            <div class="card">
+                <h3>Card One</h3>
+                <p>Padding creates space inside the element. Border surrounds the content. Margin creates space outside the element.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="s4">
+        <h1>🔤 CSS Fonts</h1>
+        <div class="s4box">Light Font Weight (300)</div>
+        <div class="s4box">Light Font Weight (300)</div>
+        <div class="s4box">Light Font Weight (300)</div>
+        <p>This paragraph demonstrates font-family, font-size, letter-spacing, line-height, and font-weight properties.</p>
+    </section>
+
+    <footer>
+        © 2026 CSS Learning Project | Designed for Frontend Practice
+    </footer>
+
+
+</body>
+</html>
