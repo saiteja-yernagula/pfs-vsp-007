@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+     
+
+        /* 
+        units
+        1) absolute units- fixed values
+        px,inch,cm,mm
+
+        2) relative units- varies
+        %- it  will always depends on the parent
+        viewport height and width-it will always depends on the view port (visible screen)
+
+        rem- it will depends on the html default font size - 16px 
+        */
+           /* div{
+            background:yellow;
+            width:50vw;
+            height:500px;
+        }
+        div>p{
+            background:red;
+            width:50vw;
+            height:50vh;
+            font-size:2rem;
+        }
+        html{
+            font-size:20px;
+        } */
+
+        /* 
+        flexbox
+        it is one dimensional layout model that is used to create simple layouts
+
+        1) flex-container (parent properties)
+        1) display:flex;
+        it will create the flex container and it will change the direction of childs into row
+
+        2) justify-content:
+        it will control the child item on main axis
+            justify-content:center;
+            justify-content:end;
+            justify-content:start;by default
+            justify-content:space-between;
+            justify-content:space-evenly;
+            justify-content:space-around;
+
+        3) align-items
+        it will control the child items on cross axis
+ align-items:stretch; default
+            align-items:center;
+            align-items:end;
+            align-items:start;
+
+        4) flex-wrap 
+        it is used to create the multiple rows it will wrap the items to the next row
+     flex-wrap:wrap-reverse;
+            flex-wrap:wrap;
+
+        5) align-content
+         it will control the child items on cross axis when there is a more than one row
+         align-content:center;
+            align-content:end;
+            align-content:start;
+            align-content:space-between;
+            align-content:space-around;
+            align-content:space-evenly;
+            align-content:stretch;
+
+        6) gap - it wil create the gap between rows and cols
+gap:10px 20px;
+        7) flex-direction- it will change the direction of the child items
+
+      flex-direction:column;
+            flex-direction:row;
+            flex-direction:row-reverse;
+            flex-direction:column-reverse;
+
+
+     8) flex-flow- it is a shortcut for flexwrap and flex direction
+            flex-flow: wrap row;
+
+    2) flex-items -(child properties)
+
+    1) flex-basis:it  specifies the initail width of an item
+
+        */
+        .parent{
+            background:lightgoldenrodyellow;
+            display:flex;
+            justify-content:center;
+            justify-content:end;
+            justify-content:start;
+            justify-content:space-between;
+            justify-content:space-evenly;
+            justify-content:space-around;
+            height:100vh;
+            /* align-items:stretch;
+            align-items:center;
+            align-items:end;
+            align-items:start; */
+            /* flex-wrap:wrap-reverse;
+            flex-wrap:wrap; */
+            align-content:center;
+            align-content:end;
+            align-content:start;
+            align-content:space-between;
+            align-content:space-around;
+            align-content:space-evenly;
+            align-content:stretch;
+            gap:10px 20px;
+            flex-direction:column;
+            flex-direction:row;
+            flex-direction:row-reverse;
+            flex-direction:column-reverse;
+            flex-flow: wrap row;
+        }
+        .child{
+            background:lightcoral;
+            flex-basis:25%;
+            padding:40px;
+        }
+    </style> 
+</head>
+<body>
+    <div class="parent">
+        <div class="child">content1</div>
+        <div class="child" style="order:4">content2</div>
+        <div class="child">content3</div>
+        <div class="child" style="order:-10">content4</div>
+        <div class="child">content5</div>
+        <div class="child">content6</div>
+        <div class="child">content7</div>
+        <div class="child">content8</div>
+        <!-- <div class="child">content3</div> -->
+        
+    </div>
+
+
+
+
+</body>
+</html>
