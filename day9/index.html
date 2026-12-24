@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css" integrity="sha512-QeR2VH+lsBE5LSAe1Q5EnTBbe7XTBubt8dG93Y7gidSgdMCr8nVqKcfKAMyN96SV8KDbZVTDXChatu5G2KQGzg==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    <style>
+        *{
+            margin:0;
+            padding:0;
+            box-sizing: border-box;
+        }
+        header{
+            background:black;
+            color:white;
+            padding:3%;
+            display:flex;
+            justify-content: space-between;
+            align-items:center;
+        }
+        header span{
+            color:green;
+            border:2px solid green;
+            padding:5px;
+        }
+        header a{
+            color:white;
+            margin:10px;
+            transition: all 0.5s;
+        }
+        header a:hover{
+        color:green;
+        }
+
+        .s1{
+            background:black;
+            color:white;
+            padding:3%;
+            display:flex;
+            align-items:center;
+            line-height: 1.3;
+            font-size:1.3rem
+        }
+        .s1>div{
+            flex-basis:50%;   
+        }
+        .s1 img{
+            width:100%;
+            height:100%;
+        }
+        .s1 span{
+            color:green
+        }
+        .btn1,.btn2{
+            padding:10px;
+            transition: all 0.5s;
+            border: 2px solid green;
+        }
+        .btn1{
+         background:green
+        }
+        .btn2{
+            background:transparent;
+            color:white;
+        }
+        .btn1:hover,.btn2:hover{
+            transform: translate(0,-8px);
+        }
+
+        .s2{
+            background:black;
+            padding:40px;
+        }
+        .s2>div{
+            height:90vh;
+            background:rgb(38, 45, 52);
+            display:flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .s2 h1{
+            background:green;
+            color:white;
+            padding:10px;
+        }
+
+
+        .s3{
+            background:black;
+            color:white;
+            padding:3%;
+            text-align: center;
+        }
+        .s3>h1{
+            padding:30px;
+        }
+        .s3parent{
+            display:flex;
+            gap:20px;
+            justify-content: space-evenly;
+        }
+        .s3child{
+            text-align:center;
+            flex-basis:20%;
+            padding:2%;
+            line-height: 1.4;
+            background:rgb(43, 48, 55);
+            transition: all 0.3s;
+            border: 2px solid rgb(43, 48, 55);
+
+        }
+        .s3 i{
+            font-size:3rem;
+            color:green;
+        }
+        .s3child:hover{
+            transform: translate(0px ,-8px);
+            border: 2px solid green;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1><span>JD</span> John Doe</h1>
+        <nav>
+            <a href="#abt">About</a>
+            <a href="#ach">Achievements</a>
+            <a href="#edu">Education</a>
+            <a href="#proj">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section class="s1" id="about">
+        <div>
+            <h1>Hi, I'm <span>John Doe</span></h1>
+            <h1>I build simple and clean websites.</h1>
+            <p>I am a web development student who loves turning ideas into real, working web pages</p>
+            <button class="btn1">View Projects</button>
+            <button class="btn2">Download CV</button>
+        </div>
+        <div>
+            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="">
+        </div>
+    </section>
+
+    <section class="s2">
+        <div>
+            <h1>FullStack Dev</h1>
+        </div>
+    </section>
+
+    <section class="s3">
+        <h1>What I Do</h1>
+        <div class="s3parent">
+            
+            <div class="s3child">
+               <i class="fa-solid fa-desktop"></i>
+                <h1>Web Design</h1>
+                <p>Design clean and attractive websites that provide great user experience.</p>
+            </div>
+
+             <div class="s3child">
+                <i class="fa-solid fa-headphones"></i>
+                <h1>Support</h1>
+                <p>Design clean and attractive websites that provide great user experience.</p>
+            </div>
+
+             <div class="s3child">
+               <i class="fa-solid fa-rocket"></i>
+                <h1>Performance</h1>
+                <p>Design clean and attractive websites that provide great user experience.</p>
+            </div>
+
+             <div class="s3child">
+               <i class="fa-solid fa-code"></i>
+                <h1>Development</h1>
+                <p>Design clean and attractive websites that provide great user experience.</p>
+            </div>
+
+        </div>
+    </section>
+    
+
+
+
+</body>
+</html>
